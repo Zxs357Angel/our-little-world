@@ -543,6 +543,10 @@ botonAnterior.addEventListener("click", () => {
 audioFinal.addEventListener("ended", () => {
     if (pistaActual < pistas.length - 1) {
         cargarPista(pistaActual + 1, true);
+    } else {
+        musicaFondo.play().catch(error => {
+            console.log("No se pudo reanudar la música:", error);
+        });
     }
 });
 
