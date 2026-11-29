@@ -520,13 +520,6 @@ botonReproducir.addEventListener("click", () => {
     }
 });
 
-// Cuando termine el audio final, vuelve la música de fondo
-audioFinal.addEventListener("ended", () => {
-    musicaFondo.play().catch(error => {
-        console.log("No se pudo reanudar la música:", error);
-    });
-});
-
 audioFinal.addEventListener("play", () => {
     botonReproducir.textContent = "⏸";
 });
